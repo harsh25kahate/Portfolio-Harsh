@@ -29,17 +29,12 @@ const About = () => {
                 'App Developer',
                 'UI/UX Designer',
                 'AI/ML Enthusiast',
-                'React & React Native Expert',
+                'React & React Native Developer',
                 'Backend Developer',
                 'Frontend Developer',
-                'JavaScript Ninja',
-                'TypeScript Developer',
                 'Node.js Developer',
-                'Machine Learning Practitioner',
-                'Data Enthusiast',
+                'Machine Learning Developer',
                 'Problem Solver',
-                'Tech Innovator',
-                'Open Source Contributor',
               ]}
               speed={150}
               eraseSpeed={70}
