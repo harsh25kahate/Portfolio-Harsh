@@ -143,74 +143,57 @@ export const education = [
 ];
 
 export const projects = [
+
   {
     id: 0,
-    title: "Divyan Chatbot – AI Conversational Assistant",
-    description: "Divyan Chatbot is an AI-powered conversational assistant built with React.js and Node.js. It provides instant responses, fetches relevant data from APIs, and helps users navigate through complex queries seamlessly. Ideal for websites, help desks, and personal assistants.",
-    tags: ["React JS", "Node.js", "API", "Chatbot", "AI"],
-    github: "https://github.com/harsh25kahate/divyan-chatbot",
+    title: "Advisor_AI – Product Recommendation Engine",
+    description: "Gemini-based Product Search Agent is a smart assistant built with React Native and Python.It helps users find products effortlessly, even when queries are asked in simple, natural English.The agent retrieves data from a structured JSON dataset and provides personalized, relevant suggestions, showcasing practical AI-powered search and recommendation.",
+    tags: ["React Native", "Python", "Gemini"],
+    github: "https://github.com/harsh25kahate/Advisor--AI",
   },
   {
     id: 1,
-    title: "Smart Nagar Palika – Citizen Complaint Management System",
-    description: "A comprehensive full-stack web and mobile application built using React Native, React.js, Node.js, and MySQL. It allows citizens to easily lodge complaints regarding municipal issues, track their status in real-time, and ensures prompt resolution by municipal staff. Designed for seamless communication, transparency, and efficient local governance.",
-
-    tags: ["HTML", "CSS", "JavaScript", "React JS", "API", "Node.js", "MySQL"],
-    github: "https://github.com/harsh25kahate/",
-    webapp: "https://githubprofiledetective.netlify.app/",
+    title: "Divyang Chatbot – AI Conversational Assistant",
+    description: "Divyang Chatbot is a conversational assistant I built using React.js, Node.js and Gemini API .This chatbot is specially designed to help divyang (disabled) people understand and navigate the government portal with ease.Developed for two cities: Parbhani and Ahilyanagar.Helps specially-abled people discover the yojanas (schemes) they are eligible for.Assists with login and registration for smoother access to services.",
+    tags: ["React JS", "Node.js", "API", "Chatbot", "AI"],
+    github: "",
   },
   {
     id: 2,
-    title: "Advisor_AI – Product Recommendation Engine",
-    description: "An intelligent search engine that interprets user queries and provides personalized product recommendations from a structured dataset. Built with React Native and Python, it leverages advanced algorithms for relevance ranking and user-centric suggestions, demonstrating practical AI-powered recommendation systems.",
-
-    tags: ["React Native", "Python", "Gemini"],
-    github: "https://github.com/harsh25kahate/",
+    title: "Smart Nagar Palika – Citizen Complaint Management System",
+    description: "A comprehensive full-stack web and mobile application built using React Native, React.js, Node.js, and MySQL. It allows citizens to easily lodge complaints regarding municipal issues, track their status in real-time, and ensures prompt resolution by municipal staff. Designed for seamless communication, transparency, and efficient local governance.",
+    tags: ["HTML", "CSS", "JavaScript", "React JS", "API", "Node.js", "MySQL"],
+    github: "",
   },
+  
   {
     id: 3,
     title: "Resume Analyzer – AI Resume Screening Tool",
     description: "An AI-driven application that uses NLP and BERT models to analyze resumes and extract critical information such as skills, experience, and education. It automates candidate screening, helping recruiters shortlist profiles efficiently and accurately, reducing manual effort and improving hiring quality.",
-
     tags: ["Python", "NLP", "BERT"],
-    github: "https://github.com/harsh25kahate/",
+    github: "https://github.com/harsh25kahate/Resume-Analyser",
   },
   {
     id: 4,
     title: "OCR Scanner – Text Extraction Tool",
     description: "A mobile application built with Flutter and ML libraries to extract, digitize, and process text from images. Supports multiple image formats, enables copy and save options, and improves accuracy with preprocessing techniques. Ideal for converting physical documents into editable digital text.",
-
     tags: ["ML", "OCR"],
-    github: "https://github.com/harsh25kahate/",
+    github: "https://github.com/harsh25kahate/ocr_scanner",
   },
   {
     id: 5,
-    title: "Task Reminder Chrome Extension",
-    description: "A productivity-enhancing Chrome extension that helps users manage tasks and set timely reminders. Built with JavaScript, HTML, and CSS, it provides a simple interface for creating, tracking, and completing tasks efficiently, boosting daily workflow and organization.",
-
-    tags: ["JavaScript", "Chrome Extension", "HTML", "CSS"],
-    github: "https://github.com/harsh25kahate/",
-  },
-  {
-    id: 6,
     title: "Gold Price Prediction – ML Forecasting",
     description: "A machine learning project utilizing regression models to predict gold prices based on historical and market data. Implements feature selection and data transformation techniques to improve prediction accuracy, demonstrating data-driven financial forecasting solutions.",
     tags: ["Python", "Machine Learning", "Regression"],
-    github: "https://github.com/harsh25kahate/",
+    github: "https://github.com/harsh25kahate/machine-learning-training",
   },
   {
-    id: 7,
+    id: 6,
     title: "Fake News Detection – NLP Classifier",
     description: "An AI-powered application that classifies news articles as real or fake using natural language processing and machine learning models. Incorporates text preprocessing, feature extraction, and classification algorithms to accurately detect misinformation, promoting informed decision-making.",
     tags: ["Python", "Machine Learning", "Regression"],
-    github: "https://github.com/harsh25kahate/",
+    github: "https://github.com/harsh25kahate/machine-learning-training",
   },
-  {
-    id: 8,
-    title: "Divyan Chatbot – AI Conversational Assistant",
-    description: "Divyan Chatbot is an AI-powered conversational assistant built with React.js and Node.js. It provides instant responses, fetches relevant data from APIs, and helps users navigate through complex queries seamlessly. Ideal for websites, help desks, and personal assistants.",
-    tags: ["React JS", "Node.js", "API", "Chatbot", "AI"],
-    github: "https://github.com/harsh25kahate/divyan-chatbot",
-  },
+  
 ];
 
