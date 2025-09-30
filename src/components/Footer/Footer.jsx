@@ -22,7 +22,7 @@ const Footer = () => {
             { name: "About", id: "about" },
             { name: "Skills", id: "skills" },
             { name: "Experience", id: "experience" },
-            { name: "Projects", id: "projects" },
+            { name: "Projects", id: "work" },
             { name: "Education", id: "education" },
           ].map((item, index) => (
             <button
@@ -40,7 +40,6 @@ const Footer = () => {
           {[
            
             { icon: <FaLinkedin />, link: "https://www.linkedin.com/in/harshkahate3101/" },
-            // { icon: <FaInstagram />, link: "https://www.instagram.com/coding_.master/" },
             { icon: <FaGithub />, link: "https://github.com/harsh25kahate/" },
             
           ].map((item, index) => (

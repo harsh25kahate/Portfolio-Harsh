@@ -38,7 +38,7 @@ const Education = () => {
               {/* Flex container for image and text */}
               <div className="flex items-center space-x-6">
                 {/* School Logo/Image */}
-                <div className="w-24 h-16 bg-white rounded-md overflow-hidden">
+                <div className="w-25 h-25 bg-white rounded-md overflow-hidden">
                   <img
                     src={edu.img}
                     alt={edu.school}
