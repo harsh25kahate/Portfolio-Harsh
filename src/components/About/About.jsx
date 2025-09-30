@@ -27,14 +27,8 @@ const About = () => {
               text={[
                 'Fullstack Developer',
                 'App Developer',
-                'UI/UX Designer',
                 'AI/ML Enthusiast',
-                'React & React Native Developer',
-                'Backend Developer',
-                'Frontend Developer',
-                'Node.js Developer',
                 'Machine Learning Developer',
-                'Problem Solver',
               ]}
               speed={150}
               eraseSpeed={70}
