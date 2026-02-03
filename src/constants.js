@@ -138,62 +138,69 @@ export const education = [
     date: "Apr 2017 - Mar 2019",
     grade: "78.4%",
     desc: "Completed class 10 education under CBSE board.",
-    degree: "CBSE(X)-All Subjects" 
+    degree: "CBSE(X)-All Subjects"
   },
 ];
 
 export const projects = [
-
   {
     id: 0,
+    title: "Quality management system",
+    description: "Designed and developed a responsive QMS frontend using React.js and Tailwind CSS, focusing on UI scalability, component reusability, and REST API integration.", tags: ["React JS", "Node.js", "API", "Chatbot", "AI"],
+    tags: ["React.js", "Tailwind CSS", "REST API", "Frontend Development", "QMS"],
+    github: "",
+  },
+
+  {
+    id: 1,
     title: "Advisor_AI – Product Recommendation Engine",
     description: "Gemini-based Product Search Agent is a smart assistant built with React Native and Python.It helps users find products effortlessly, even when queries are asked in simple, natural English.The agent retrieves data from a structured JSON dataset and provides personalized, relevant suggestions, showcasing practical AI-powered search and recommendation.",
     tags: ["React Native", "Python", "Gemini"],
     github: "https://github.com/harsh25kahate/Advisor--AI",
   },
   {
-    id: 1,
+    id: 2,
     title: "Divyang Chatbot – AI Conversational Assistant",
     description: "Divyang Chatbot is a conversational assistant I built using React.js, Node.js and Gemini API .This chatbot is specially designed to help divyang (disabled) people understand and navigate the government portal with ease.Developed for two cities: Parbhani and Ahilyanagar.Helps specially-abled people discover the yojanas (schemes) they are eligible for.Assists with login and registration for smoother access to services.",
     tags: ["React JS", "Node.js", "API", "Chatbot", "AI"],
     github: "",
   },
   {
-    id: 2,
+    id: 3,
     title: "Smart Nagar Palika – Citizen Complaint Management System",
     description: "A comprehensive full-stack web and mobile application built using React Native, React.js, Node.js, and MySQL. It allows citizens to easily lodge complaints regarding municipal issues, track their status in real-time, and ensures prompt resolution by municipal staff. Designed for seamless communication, transparency, and efficient local governance.",
     tags: ["HTML", "CSS", "JavaScript", "React JS", "API", "Node.js", "MySQL"],
     github: "",
   },
-  
+
   {
-    id: 3,
+    id: 4,
     title: "Resume Analyzer – AI Resume Screening Tool",
     description: "An AI-driven application that uses NLP and BERT models to analyze resumes and extract critical information such as skills, experience, and education. It automates candidate screening, helping recruiters shortlist profiles efficiently and accurately, reducing manual effort and improving hiring quality.",
     tags: ["Python", "NLP", "BERT"],
     github: "https://github.com/harsh25kahate/Resume-Analyser",
   },
   {
-    id: 4,
+    id: 5,
     title: "OCR Scanner – Text Extraction Tool",
     description: "A mobile application built with Flutter and ML libraries to extract, digitize, and process text from images. Supports multiple image formats, enables copy and save options, and improves accuracy with preprocessing techniques. Ideal for converting physical documents into editable digital text.",
     tags: ["ML", "OCR"],
     github: "https://github.com/harsh25kahate/ocr_scanner",
   },
   {
-    id: 5,
+    id: 6,
     title: "Gold Price Prediction – ML Forecasting",
     description: "A machine learning project utilizing regression models to predict gold prices based on historical and market data. Implements feature selection and data transformation techniques to improve prediction accuracy, demonstrating data-driven financial forecasting solutions.",
     tags: ["Python", "Machine Learning", "Regression"],
     github: "https://github.com/harsh25kahate/machine-learning-training",
   },
   {
-    id: 6,
+    id: 7,
     title: "Fake News Detection – NLP Classifier",
     description: "An AI-powered application that classifies news articles as real or fake using natural language processing and machine learning models. Incorporates text preprocessing, feature extraction, and classification algorithms to accurately detect misinformation, promoting informed decision-making.",
     tags: ["Python", "Machine Learning", "Regression"],
     github: "https://github.com/harsh25kahate/machine-learning-training",
   },
-  
+
 ];
 
