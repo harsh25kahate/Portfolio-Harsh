@@ -4,13 +4,15 @@ import cssLogo from './assets/tech_logo/css.png';
 import sassLogo from './assets/tech_logo/sass.png';
 import javascriptLogo from './assets/tech_logo/javascript.png';
 import reactjsLogo from './assets/tech_logo/reactjs.png';
-import ReactNativeLogo from './assets/tech_logo/reactjs.png';
+import ReactNativeLogo from './assets/tech_logo/reactnative.png';
+import reduxLogo from './assets/tech_logo/redux.png';
 import tailwindcssLogo from './assets/tech_logo/tailwindcss.png';
 import materialuiLogo from './assets/tech_logo/materialui.png';
 import bootstrapLogo from './assets/tech_logo/bootstrap.png';
 import nodejsLogo from './assets/tech_logo/nodejs.png';
 import expressjsLogo from './assets/tech_logo/express.png';
 import mysqlLogo from './assets/tech_logo/mysql.png';
+import apiLogo from './assets/tech_logo/api.png';
 import mongodbLogo from './assets/tech_logo/mongodb.png';
 import firebaseLogo from './assets/tech_logo/firebase.png';
 import javaLogo from './assets/tech_logo/java.png';
@@ -45,36 +47,49 @@ import removebgLogo from './assets/work_logo/remove_bg.png';
 
 export const SkillsInfo = [
   {
+    title: 'Languages',
+    skills: [
+      { name: 'JavaScript', logo: javascriptLogo },
+      { name: 'TypeScript', logo: typescriptLogo },
+      { name: 'Python', logo: pythonLogo },
+      { name: 'JAVA', logo: javaLogo },
+      { name: 'SQL', logo: mysqlLogo },
+    ],
+  },
+  {
     title: 'Frontend',
     skills: [
-      { name: 'HTML', logo: htmlLogo },
-      { name: 'CSS', logo: cssLogo },
-      // { name: 'Sass', logo: sassLogo },
-      { name: 'JavaScript', logo: javascriptLogo },
-      { name: 'React JS', logo: reactjsLogo },
-      { name: 'React Native', logo: ReactNativeLogo },
+      { name: 'React.js', logo: reactjsLogo },
+      { name: 'React Native (Expo)', logo: ReactNativeLogo },
+      { name: 'HTML5', logo: htmlLogo },
+      { name: 'CSS3', logo: cssLogo },
       { name: 'Tailwind CSS', logo: tailwindcssLogo },
-      { name: 'Material UI', logo: materialuiLogo },
       { name: 'Bootstrap', logo: bootstrapLogo },
+      { name: 'Material UI (MUI)', logo: materialuiLogo },
     ],
   },
   {
     title: 'Backend',
     skills: [
-      { name: 'Node JS', logo: nodejsLogo },
-      { name: 'Express JS', logo: expressjsLogo },
-      { name: 'MySQL', logo: mysqlLogo },
-      { name: 'MongoDB', logo: mongodbLogo },
-      { name: 'Firebase', logo: firebaseLogo },
+      { name: 'Node.js', logo: nodejsLogo },
+      { name: 'Express.js', logo: expressjsLogo },
+      { name: 'Redux', logo: reduxLogo },
+      { name: 'REST API Development', logo: apiLogo },
+      { name: 'Client-Server Architecture' },
     ],
   },
   {
-    title: 'Languages',
+    title: 'Databases',
     skills: [
-      { name: 'Java', logo: javaLogo },
-      { name: 'Python', logo: pythonLogo },
-      { name: 'JavaScript', logo: javascriptLogo },
-      { name: 'TypeScript', logo: typescriptLogo },
+      { name: 'MySQL', logo: mysqlLogo },
+      { name: 'MongoDB', logo: mongodbLogo },
+    ],
+  },
+  {
+    title: 'Cloud',
+    skills: [
+      { name: 'AWS (EC2, S3, API Gateway)' },
+      { name: 'Google Cloud Platform (GCP)' },
     ],
   },
   {
@@ -82,11 +97,29 @@ export const SkillsInfo = [
     skills: [
       { name: 'Git', logo: gitLogo },
       { name: 'GitHub', logo: githubLogo },
-      { name: 'VS Code', logo: vscodeLogo },
       { name: 'Postman', logo: postmanLogo },
-      { name: 'Compass', logo: mcLogo },
+      { name: 'VS Code', logo: vscodeLogo },
       { name: 'Vercel', logo: vercelLogo },
       { name: 'Figma', logo: figmaLogo },
+    ],
+  },
+  {
+    title: 'AI / ML',
+    skills: [
+      { name: 'LLM based services (OpenAI, Gemini)' },
+      { name: 'RAG' },
+      { name: 'embeddings' },
+      { name: 'API-based AI Systems' },
+      { name: 'Generative AI' },
+    ],
+  },
+  {
+    title: 'Core Concepts',
+    skills: [
+      { name: 'Data Structures (DSA)' },
+      { name: 'Object-Oriented Programming (OOP) & Algorithms' },
+      { name: 'Debugging & problem-solving' },
+      { name: 'scalable design' },
     ],
   },
 ];
@@ -145,61 +178,77 @@ export const education = [
 export const projects = [
   {
     id: 0,
-    title: "Quality management system",
-    description: "Designed and developed a responsive QMS frontend using React.js and Tailwind CSS, focusing on UI scalability, component reusability, and REST API integration.", tags: ["React JS", "Node.js", "API", "Chatbot", "AI"],
+    title: "The Pro Doctors – Second Opinion Platform",
+    description: "Developed both Admin and Patient Portal applications using React.js, Vite, REST APIs, and scalable feature-based architecture. Integrated 80+ APIs including OTP/JWT authentication, doctor management, appointment booking, patient onboarding, and Razorpay payment workflows. Built complete patient consultation flow where users can select doctors, book appointments, make payments, and receive Google Meet links via WhatsApp. Implemented role-based dashboards where admins can monitor appointments, patients, and doctors, while doctors can manage profiles, availability, and consultations.",
+    tags: ["React.js", "Vite", "REST API", "Razorpay", "WhatsApp API", "JWT", "Node.js"],
+    github: "",
+    webapp: "https://theprodoctors.com/",
+  },
+  {
+    id: 1,
+    title: "Quality Management System (QMS)",
+    description: "Designed and implemented reusable React.js components using a scalable component-based architecture and structured folder organization for maintainability. Developed CAPA and NC modules with comprehensive validation logic, controlled inputs, and robust failure-state handling. Built API-driven modules utilizing asynchronous JavaScript (Async/Await, Promises) for highly efficient data handling, along with testing, debugging, and resolving issues to optimize application stability.",
     tags: ["React.js", "Tailwind CSS", "REST API", "Frontend Development", "QMS"],
     github: "",
+    webapp: "https://qms-web-snowy.vercel.app/login",
   },
 
   {
-    id: 1,
-    title: "Advisor_AI – Product Recommendation Engine",
-    description: "Gemini-based Product Search Agent is a smart assistant built with React Native and Python.It helps users find products effortlessly, even when queries are asked in simple, natural English.The agent retrieves data from a structured JSON dataset and provides personalized, relevant suggestions, showcasing practical AI-powered search and recommendation.",
+    id: 2,
+    title: "AI Advisor (React Native)",
+    description: "Built a robust React Native (Expo) mobile application integrating the Gemini API for AI-driven conversational interactions, dynamic responses, and conversational assistance. Designed a component-based UI architecture with state-driven rendering for exceptionally smooth conversational flows.",
     tags: ["React Native", "Python", "Gemini"],
     github: "https://github.com/harsh25kahate/Advisor--AI",
-  },
-  {
-    id: 2,
-    title: "Divyang Chatbot – AI Conversational Assistant",
-    description: "Divyang Chatbot is a conversational assistant I built using React.js, Node.js and Gemini API .This chatbot is specially designed to help divyang (disabled) people understand and navigate the government portal with ease.Developed for two cities: Parbhani and Ahilyanagar.Helps specially-abled people discover the yojanas (schemes) they are eligible for.Assists with login and registration for smoother access to services.",
-    tags: ["React JS", "Node.js", "API", "Chatbot", "AI"],
-    github: "",
+    webapp: "",
   },
   {
     id: 3,
-    title: "Smart Nagar Palika – Citizen Complaint Management System",
-    description: "A comprehensive full-stack web and mobile application built using React Native, React.js, Node.js, and MySQL. It allows citizens to easily lodge complaints regarding municipal issues, track their status in real-time, and ensures prompt resolution by municipal staff. Designed for seamless communication, transparency, and efficient local governance.",
+    title: "Divyang Chatbot (Citizen Interaction System)",
+    description: "Developed an LLM-based chatbot using React.js and Node.js, integrating the Gemini API to help divyang (disabled) people easily understand and navigate government schemes (yojanas). Explored retrieval-based response enhancement (basic RAG) to achieve high accuracy, and optimized the architecture to comfortably support heavy interaction volumes of 5000+ users.",
+    tags: ["React JS", "Node.js", "API", "Chatbot", "AI"],
+    github: "",
+    webapp: "https://www.sakshamparbhani.in/",
+  },
+  {
+    id: 4,
+    title: "Smart Nagar Palika Citizen Complaint System",
+    description: "Independently built comprehensive web and mobile application modules, including complaint registration/resolution workflows and pagination logic. Designed powerful admin interfaces and structured data flows for complaint management, supported by robust backend services developed using Node.js, Express.js, and MySQL.",
     tags: ["HTML", "CSS", "JavaScript", "React JS", "API", "Node.js", "MySQL"],
     github: "",
+    webapp: "",
   },
 
   {
-    id: 4,
-    title: "Resume Analyzer – AI Resume Screening Tool",
-    description: "An AI-driven application that uses NLP and BERT models to analyze resumes and extract critical information such as skills, experience, and education. It automates candidate screening, helping recruiters shortlist profiles efficiently and accurately, reducing manual effort and improving hiring quality.",
+    id: 5,
+    title: "Resume Analyzer (Machine Learning / NLP)",
+    description: "Developed a resume classification and semantic analysis system using a fine-tuned BERT model. Implemented robust text preprocessing, embeddings generation, and structured evaluation workflows, alongside designing an end-to-end prediction pipeline for text-based feature extraction and relevance analysis.",
     tags: ["Python", "NLP", "BERT"],
     github: "https://github.com/harsh25kahate/Resume-Analyser",
+    webapp: "",
   },
   {
-    id: 5,
+    id: 6,
     title: "OCR Scanner – Text Extraction Tool",
     description: "A mobile application built with Flutter and ML libraries to extract, digitize, and process text from images. Supports multiple image formats, enables copy and save options, and improves accuracy with preprocessing techniques. Ideal for converting physical documents into editable digital text.",
     tags: ["ML", "OCR"],
     github: "https://github.com/harsh25kahate/ocr_scanner",
+    webapp: "",
   },
   {
-    id: 6,
+    id: 7,
     title: "Gold Price Prediction – ML Forecasting",
     description: "A machine learning project utilizing regression models to predict gold prices based on historical and market data. Implements feature selection and data transformation techniques to improve prediction accuracy, demonstrating data-driven financial forecasting solutions.",
     tags: ["Python", "Machine Learning", "Regression"],
     github: "https://github.com/harsh25kahate/machine-learning-training",
+    webapp: "",
   },
   {
-    id: 7,
+    id: 8,
     title: "Fake News Detection – NLP Classifier",
     description: "An AI-powered application that classifies news articles as real or fake using natural language processing and machine learning models. Incorporates text preprocessing, feature extraction, and classification algorithms to accurately detect misinformation, promoting informed decision-making.",
     tags: ["Python", "Machine Learning", "Regression"],
     github: "https://github.com/harsh25kahate/machine-learning-training",
+    webapp: "",
   },
 
 ];

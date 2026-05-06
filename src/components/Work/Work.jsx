@@ -22,7 +22,7 @@ const Work = () => {
   return (
     <section
       id="work"
-      className="py-24 px-[12vw] md:px-[7vw] lg:px-[20vw] font-sans relative"
+      className="py-24 px-6 md:px-12 lg:px-[10vw] font-sans relative"
     >
       {/* Section Title */}
       <div className="text-center mb-16">
@@ -103,23 +103,34 @@ const Work = () => {
                 ))}
               </div>
 
-              <div className="flex flex-col items-center gap-2 mt-4">
+              <div className="flex flex-wrap justify-center gap-4 mt-4">
                 <a
                   href={selectedProject.github || "#"}
                   target={selectedProject.github ? "_blank" : "_self"}
                   rel="noopener noreferrer"
                   onClick={handleClick}
-                  className="bg-gray-800 hover:bg-purple-800 text-gray-400 lg:px-6 lg:py-2 px-4 py-2 rounded-xl lg:text-xl text-sm font-semibold text-center cursor-pointer"
+                  className="bg-gray-800 hover:bg-purple-800 text-gray-400 lg:px-6 lg:py-2 px-4 py-2 rounded-xl lg:text-xl text-sm font-semibold text-center cursor-pointer transition-colors"
                 >
                   View Code
                 </a>
 
-                {showMessage && !selectedProject.github && (
-                  <p className="text-red-500 text-sm font-medium mt-1">
-                  The code for this project is confidential and cannot be shared publicly due to company policy.
-                  </p>
+                {selectedProject.webapp && (
+                  <a
+                    href={selectedProject.webapp}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="bg-purple-600 hover:bg-purple-800 text-white lg:px-6 lg:py-2 px-4 py-2 rounded-xl lg:text-xl text-sm font-semibold text-center cursor-pointer transition-colors"
+                  >
+                    Live Demo
+                  </a>
                 )}
               </div>
+
+              {showMessage && !selectedProject.github && (
+                <p className="text-red-500 text-sm font-medium mt-3 text-center">
+                  The code for this project is confidential and cannot be shared publicly due to company policy.
+                </p>
+              )}
             </div>
           </div>
         </div>

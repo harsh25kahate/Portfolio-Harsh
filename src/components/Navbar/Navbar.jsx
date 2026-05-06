@@ -38,13 +38,13 @@ const Navbar = () => {
 
   return (
     <nav
-      className={`fixed top-0 w-full z-50 transition duration-300 px-[7vw] md:px-[7vw] lg:px-[20vw] ${
+      className={`fixed top-0 w-full z-50 transition duration-300 px-6 md:px-12 lg:px-[5vw] ${
         isScrolled ? "bg-[#050414] bg-opacity-50 backdrop-blur-md shadow-md" : "bg-transparent"
       }`}
     >
       <div className="text-white py-5 flex justify-between items-center">
         {/* Logo */}
-        <div className="text-lg font-semibold cursor-pointer">
+        <div className="text-xl md:text-2xl font-bold cursor-pointer tracking-wide hover:scale-105 transition-transform duration-200">
           <span className="text-[#8245ec]">&lt;</span>
           <span className="text-white">Harsh</span>
           <span className="text-[#8245ec]">/</span>
@@ -53,12 +53,12 @@ const Navbar = () => {
         </div>
 
         {/* Desktop Menu */}
-        <ul className="hidden md:flex space-x-8 text-gray-300">
+        <ul className="hidden md:flex space-x-8 text-gray-300 text-base md:text-lg lg:text-xl font-semibold tracking-wide">
           {menuItems.map((item) => (
             <li
               key={item.id}
-              className={`cursor-pointer hover:text-[#8245ec] ${
-                activeSection === item.id ? "text-[#8245ec]" : ""
+              className={`cursor-pointer hover:text-[#8245ec] hover:-translate-y-[2px] transition-all duration-200 ${
+                activeSection === item.id ? "text-[#8245ec] scale-105" : ""
               }`}
             >
               <button onClick={() => handleMenuItemClick(item.id)}>
@@ -69,22 +69,22 @@ const Navbar = () => {
         </ul>
 
         {/* Social Icons */}
-        <div className="hidden md:flex space-x-4">
+        <div className="hidden md:flex space-x-5 items-center">
           <a
             href="https://github.com/harsh25kahate/"
             target="_blank"
             rel="noopener noreferrer"
-            className="text-gray-300 hover:text-[#8245ec]"
+            className="text-gray-300 hover:text-[#8245ec] hover:-translate-y-[3px] hover:scale-110 transition-all duration-200"
           >
-            <FaGithub size={24} />
+            <FaGithub size={26} />
           </a>
           <a
             href="https://www.linkedin.com/in/harshkahate3101/"
             target="_blank"
             rel="noopener noreferrer"
-            className="text-gray-300 hover:text-[#8245ec]"
+            className="text-gray-300 hover:text-[#8245ec] hover:-translate-y-[3px] hover:scale-110 transition-all duration-200"
           >
-            <FaLinkedin size={24} />
+            <FaLinkedin size={26} />
           </a>
         </div>
 
@@ -107,11 +107,11 @@ const Navbar = () => {
       {/* Mobile Menu Items */}
       {isOpen && (
         <div className="absolute top-16 left-1/2 transform -translate-x-1/2 w-4/5 bg-[#050414] bg-opacity-50 backdrop-filter backdrop-blur-lg z-50 rounded-lg shadow-lg md:hidden">
-          <ul className="flex flex-col items-center space-y-4 py-4 text-gray-300">
+          <ul className="flex flex-col items-center space-y-4 py-5 text-gray-300 text-lg font-semibold tracking-wide">
             {menuItems.map((item) => (
               <li
                 key={item.id}
-                className={`cursor-pointer hover:text-white ${
+                className={`cursor-pointer hover:text-white transition-colors duration-200 ${
                   activeSection === item.id ? "text-[#8245ec]" : ""
                 }`}
               >
@@ -120,22 +120,22 @@ const Navbar = () => {
                 </button>
               </li>
             ))}
-            <div className="flex space-x-4">
+            <div className="flex space-x-5 pt-2">
               <a
                 href="https://github.com/harsh25kahate/"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-gray-300 hover:text-white"
+                className="text-gray-300 hover:text-white transition-colors duration-200"
               >
-                <FaGithub size={24} />
+                <FaGithub size={26} />
               </a>
               <a
                 href="https://www.linkedin.com/in/harshkahate3101/"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-gray-300 hover:text-white"
+                className="text-gray-300 hover:text-white transition-colors duration-200"
               >
-                <FaLinkedin size={24} />
+                <FaLinkedin size={26} />
               </a>
             </div>
           </ul>

@@ -2,11 +2,12 @@
 import React from "react";
 import { SkillsInfo } from "../../constants";
 import Tilt from "react-parallax-tilt";
+import { FaCode } from "react-icons/fa";
 
 const Skills = () => (
   <section
     id="skills"
-    className="py-24 pb-24 px-[12vw] md:px-[7vw] lg:px-[20vw] font-sans bg-skills-gradient clip-path-custom"
+    className="py-24 pb-24 px-6 md:px-12 lg:px-[10vw] font-sans bg-skills-gradient clip-path-custom"
   >
     {/* Section Title */}
     <div className="text-center mb-8">
@@ -44,11 +45,15 @@ const Skills = () => (
                   key={`${category.title}-${skillIndex}`} // ensures uniqueness
                   className="flex items-center justify-center space-x-2 bg-transparent border-2 border-gray-700 rounded-3xl py-2 px-2 sm:py-2 sm:px-2 text-center"
                 >
-                  <img
-                    src={skill.logo}
-                    alt={`${skill.name} logo`}
-                    className="w-6 h-6 sm:w-8 sm:h-8"
-                  />
+                  {skill.logo ? (
+                    <img
+                      src={skill.logo}
+                      alt={`${skill.name} logo`}
+                      className="w-6 h-6 sm:w-8 sm:h-8 object-contain"
+                    />
+                  ) : (
+                    <FaCode className="w-5 h-5 sm:w-6 sm:h-6 text-[#8245ec] flex-shrink-0" />
+                  )}
                   <span className="text-xs sm:text-sm text-gray-300">
                     {skill.name}
                   </span>
